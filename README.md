@@ -31,19 +31,6 @@ Simulation software, embedded C programming
 - The MPPT controller keeps the panel near its maximum power point.
 - Power extraction and battery charging improve compared to a system without MPPT.
 
-## Images
-Add your simulation model, output graphs and hardware photo in the `images` folder.
-
-## Repository Structure
-```
-solar-mppt-battery-charger/
-├── simulation/
-├── code/
-├── images/
-├── docs/
-└── README.md
-```
-
 ## Future Scope
 - Battery state-of-charge based charging.
 - IoT monitoring of panel and battery data.
